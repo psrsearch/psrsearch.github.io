@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pulsar Search Collaboratory</title>
+<meta name="description" content="Open-source software for the Pulsar Search Collaboratory — students and volunteers discovering pulsars in radio-telescope data." />
+<style>
+  :root{--bg:#0b1020;--panel:#121a33;--fg:#e8ecf6;--muted:#9aa6c5;--accent:#7cc4ff;}
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+       background:radial-gradient(1200px 600px at 70% -10%,#1a2547 0%,var(--bg) 60%);
+       color:var(--fg);min-height:100vh;display:flex;flex-direction:column;}
+  .wrap{max-width:760px;margin:0 auto;padding:6rem 1.5rem 3rem;flex:1;}
+  .tag{color:var(--accent);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;}
+  h1{font-size:2.6rem;margin:.25rem 0 .5rem;letter-spacing:-.02em;}
+  p{color:var(--muted);line-height:1.65;font-size:1.05rem;}
+  .lead{color:var(--fg);font-size:1.2rem;}
+  a{color:var(--accent);}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.5rem 0;}
+  .card{background:var(--panel);border:1px solid #20305c;border-radius:12px;padding:1.25rem 1.4rem;
+        text-decoration:none;color:inherit;transition:border-color .15s,transform .15s;}
+  .card:hover{border-color:var(--accent);transform:translateY(-2px);}
+  .card h2{margin:0 0 .35rem;font-size:1.05rem;}
+  .card span{color:var(--muted);font-size:.92rem;}
+  footer{color:var(--muted);font-size:.85rem;text-align:center;padding:2rem 1rem;border-top:1px solid #1b2647;}
+  @media (max-width:560px){.cards{grid-template-columns:1fr;}h1{font-size:2rem;}}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="tag">psrsearch</p>
+    <h1>Pulsar Search Collaboratory</h1>
+    <p class="lead">Students, teachers, and volunteers searching radio-telescope data for pulsars &mdash; and the open-source software that makes it possible.</p>
+    <p>The Pulsar Search Collaboratory (PSC) is a citizen-science program in which participants
+       classify diagnostic plots from pulsar surveys to help discover new pulsars. This GitHub
+       organization hosts the software behind the PSC platform.</p>
+    <div class="cards">
+      <a class="card" href="https://pulsars.nanograv.org">
+        <h2>Launch the PSC &rarr;</h2>
+        <span>pulsars.nanograv.org &mdash; sign in and start grading plots</span>
+      </a>
+      <a class="card" href="https://github.com/psrsearch">
+        <h2>Source code &rarr;</h2>
+        <span>Repositories for the PSC platform on GitHub</span>
+      </a>
+    </div>
+    <p>Learn more about pulsar timing and gravitational-wave detection at
+       <a href="https://nanograv.org">NANOGrav</a>.</p>
+  </main>
+  <footer>Pulsar Search Collaboratory &middot; <a href="https://pulsars.nanograv.org">pulsars.nanograv.org</a></footer>
+</body>
+</html>
